@@ -1,0 +1,222 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Strain Energy Benchmark Comparison Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 20px; }
+            .header { background-color: #f0f0f0; padding: 20px; text-align: center; }
+            .summary { background-color: #f9f9f9; padding: 15px; margin: 20px 0; }
+            .material { border: 1px solid #ccc; margin: 15px 0; padding: 15px; }
+            .component { margin: 10px 0; padding: 10px; background-color: #f5f5f5; }
+            .status { color: red; font-weight: bold; font-size: 18px; }
+            .plot-link { display: inline-block; margin: 10px; padding: 10px 20px; background-color: #007bff; color: white; text-decoration: none; border-radius: 5px; }
+            .plot-link:hover { background-color: #0056b3; }
+            table { border-collapse: collapse; width: 100%; }
+            th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+            th { background-color: #f2f2f2; }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Strain Energy Benchmark Comparison Report</h1>
+            <p>Generated on 2025-11-12 23:21:58</p>
+        </div>
+        
+        <div class="summary">
+            <h2>Overall Assessment</h2>
+            <p class="status">❌ NEEDS INVESTIGATION: Large differences > 0.05</p>
+            <p><strong>Maximum absolute difference across all components:</strong> 0.396167</p>
+            <p><strong>Average RMS difference across all components:</strong> 0.018771</p>
+        </div>
+        
+        <div class="summary">
+            <h2>Interactive Plots</h2>
+            <p>Click on the links below to view interactive comparison plots:</p>
+            <a href="adhesive_comparison.html" class="plot-link">Adhesive Material</a>
+            <a href="biaxial_comparison.html" class="plot-link">Biaxial Material</a>
+            <a href="uniaxial_comparison.html" class="plot-link">Uniaxial Material</a>
+        </div>
+        
+        <h2>Detailed Results</h2>
+    
+        <div class="material">
+            <h3>ADHESIVE Material</h3>
+            <table>
+                <tr>
+                    <th>Component</th>
+                    <th>Max Absolute Difference</th>
+                    <th>Mean Absolute Difference</th>
+                    <th>RMS Difference</th>
+                    <th>Mode Comparisons</th>
+                </tr>
+        
+                <tr>
+                    <td>Component 11</td>
+                    <td>0.001746</td>
+                    <td>0.000644</td>
+                    <td>0.000899</td>
+                    <td>1F: 0.0000<br>1E: 0.0000<br>2F: 0.0002</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 22</td>
+                    <td>0.001399</td>
+                    <td>0.000491</td>
+                    <td>0.000709</td>
+                    <td>1F: 0.0000<br>1E: 0.0000<br>2F: 0.0001</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 33</td>
+                    <td>0.002447</td>
+                    <td>0.001177</td>
+                    <td>0.001403</td>
+                    <td>1F: 0.0008<br>1E: 0.0019<br>2F: 0.0008</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 23</td>
+                    <td>0.001208</td>
+                    <td>0.000404</td>
+                    <td>0.000563</td>
+                    <td>1F: 0.0002<br>1E: 0.0001<br>2F: 0.0007</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 13</td>
+                    <td>0.000157</td>
+                    <td>0.000040</td>
+                    <td>0.000061</td>
+                    <td>1F: 0.0000<br>1E: 0.0000<br>2F: 0.0000</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 12</td>
+                    <td>0.009012</td>
+                    <td>0.003245</td>
+                    <td>0.004564</td>
+                    <td>1F: 0.0002<br>1E: 0.0001<br>2F: 0.0008</td>
+                </tr>
+            </table></div>
+        <div class="material">
+            <h3>BIAXIAL Material</h3>
+            <table>
+                <tr>
+                    <th>Component</th>
+                    <th>Max Absolute Difference</th>
+                    <th>Mean Absolute Difference</th>
+                    <th>RMS Difference</th>
+                    <th>Mode Comparisons</th>
+                </tr>
+        
+                <tr>
+                    <td>Component 11</td>
+                    <td>0.037933</td>
+                    <td>0.006340</td>
+                    <td>0.013096</td>
+                    <td>1F: 0.0007<br>1E: 0.0006<br>2F: 0.0010</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 22</td>
+                    <td>0.103145</td>
+                    <td>0.014539</td>
+                    <td>0.034673</td>
+                    <td>1F: 0.0011<br>1E: 0.0000<br>2F: 0.0072</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 33</td>
+                    <td>0.003824</td>
+                    <td>0.001395</td>
+                    <td>0.001945</td>
+                    <td>1F: 0.0001<br>1E: 0.0000<br>2F: 0.0005</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 23</td>
+                    <td>0.008450</td>
+                    <td>0.003305</td>
+                    <td>0.004520</td>
+                    <td>1F: 0.0001<br>1E: 0.0000<br>2F: 0.0009</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 13</td>
+                    <td>0.001493</td>
+                    <td>0.000266</td>
+                    <td>0.000514</td>
+                    <td>1F: 0.0000<br>1E: 0.0000<br>2F: 0.0002</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 12</td>
+                    <td>0.029419</td>
+                    <td>0.004369</td>
+                    <td>0.009942</td>
+                    <td>1F: 0.0004<br>1E: 0.0000<br>2F: 0.0019</td>
+                </tr>
+            </table></div>
+        <div class="material">
+            <h3>UNIAXIAL Material</h3>
+            <table>
+                <tr>
+                    <th>Component</th>
+                    <th>Max Absolute Difference</th>
+                    <th>Mean Absolute Difference</th>
+                    <th>RMS Difference</th>
+                    <th>Mode Comparisons</th>
+                </tr>
+        
+                <tr>
+                    <td>Component 11</td>
+                    <td>0.396167</td>
+                    <td>0.052150</td>
+                    <td>0.132738</td>
+                    <td>1F: 0.0008<br>1E: 0.0018<br>2F: 0.0055</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 22</td>
+                    <td>0.293520</td>
+                    <td>0.053853</td>
+                    <td>0.102532</td>
+                    <td>1F: 0.0009<br>1E: 0.0001<br>2F: 0.0068</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 33</td>
+                    <td>0.000575</td>
+                    <td>0.000201</td>
+                    <td>0.000304</td>
+                    <td>1F: 0.0000<br>1E: 0.0000<br>2F: 0.0000</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 23</td>
+                    <td>0.005695</td>
+                    <td>0.001953</td>
+                    <td>0.002879</td>
+                    <td>1F: 0.0000<br>1E: 0.0000<br>2F: 0.0002</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 13</td>
+                    <td>0.001291</td>
+                    <td>0.000249</td>
+                    <td>0.000455</td>
+                    <td>1F: 0.0001<br>1E: 0.0000<br>2F: 0.0003</td>
+                </tr>
+            
+                <tr>
+                    <td>Component 12</td>
+                    <td>0.077093</td>
+                    <td>0.010622</td>
+                    <td>0.026083</td>
+                    <td>1F: 0.0002<br>1E: 0.0002<br>2F: 0.0010</td>
+                </tr>
+            </table></div>
+        </body>
+    </html>
+    

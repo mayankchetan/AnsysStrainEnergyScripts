@@ -1,0 +1,89 @@
+STRAIN ENERGY BENCHMARK COMPARISON REPORT
+============================================================
+
+SUMMARY OF DIFFERENCES:
+------------------------------
+
+ADHESIVE Material:
+  Component 11:
+    Max Absolute Difference: 0.000157
+    Mean Absolute Difference: 0.000065
+    RMS Difference: 0.000092
+  Component 22:
+    Max Absolute Difference: 0.000077
+    Mean Absolute Difference: 0.000029
+    RMS Difference: 0.000045
+  Component 33:
+    Max Absolute Difference: 0.001888
+    Mean Absolute Difference: 0.001158
+    RMS Difference: 0.001268
+  Component 23:
+    Max Absolute Difference: 0.000653
+    Mean Absolute Difference: 0.000308
+    RMS Difference: 0.000393
+  Component 13:
+    Max Absolute Difference: 0.000002
+    Mean Absolute Difference: 0.000001
+    RMS Difference: 0.000001
+  Component 12:
+    Max Absolute Difference: 0.000778
+    Mean Absolute Difference: 0.000352
+    RMS Difference: 0.000464
+
+BIAXIAL Material:
+  Component 11:
+    Max Absolute Difference: 0.001029
+    Mean Absolute Difference: 0.000753
+    RMS Difference: 0.000778
+  Component 22:
+    Max Absolute Difference: 0.007154
+    Mean Absolute Difference: 0.002754
+    RMS Difference: 0.004176
+  Component 33:
+    Max Absolute Difference: 0.000474
+    Mean Absolute Difference: 0.000178
+    RMS Difference: 0.000276
+  Component 23:
+    Max Absolute Difference: 0.000948
+    Mean Absolute Difference: 0.000364
+    RMS Difference: 0.000553
+  Component 13:
+    Max Absolute Difference: 0.000229
+    Mean Absolute Difference: 0.000100
+    RMS Difference: 0.000136
+  Component 12:
+    Max Absolute Difference: 0.001890
+    Mean Absolute Difference: 0.000771
+    RMS Difference: 0.001116
+
+UNIAXIAL Material:
+  Component 11:
+    Max Absolute Difference: 0.005498
+    Mean Absolute Difference: 0.002711
+    RMS Difference: 0.003374
+  Component 22:
+    Max Absolute Difference: 0.006833
+    Mean Absolute Difference: 0.002607
+    RMS Difference: 0.003980
+  Component 33:
+    Max Absolute Difference: 0.000010
+    Mean Absolute Difference: 0.000004
+    RMS Difference: 0.000006
+  Component 23:
+    Max Absolute Difference: 0.000236
+    Mean Absolute Difference: 0.000091
+    RMS Difference: 0.000137
+  Component 13:
+    Max Absolute Difference: 0.000258
+    Mean Absolute Difference: 0.000121
+    RMS Difference: 0.000155
+  Component 12:
+    Max Absolute Difference: 0.000994
+    Mean Absolute Difference: 0.000476
+    RMS Difference: 0.000601
+
+OVERALL ASSESSMENT:
+--------------------
+Maximum absolute difference across all components: 0.007154
+Average RMS difference across all components: 0.000975
+✅ GOOD: All differences < 0.01
